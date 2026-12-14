@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f4f6fb; margin: 0; color: #222; }
+.container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+header span { margin-right: 10px; }
+.card { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.08); margin-bottom: 20px; }
+.auth { max-width: 380px; margin: 80px auto; }
+.auth form { display: flex; flex-direction: column; gap: 10px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.grid h3, .grid .error { grid-column: 1 / -1; margin: 0; }
+input { padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; }
+button { background: #4f46e5; color: #fff; border: 0; padding: 9px 16px; border-radius: 6px; cursor: pointer; margin-right: 6px; }
+button.secondary { background: #6b7280; }
+button.danger { background: #dc2626; }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; }
+th, td { padding: 10px; text-align: left; border-bottom: 1px solid #eee; font-size: 14px; }
+th { background: #eef0ff; }
+.error { color: #dc2626; font-size: 14px; }
+@media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
